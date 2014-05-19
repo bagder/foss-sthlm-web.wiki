@@ -17,4 +17,5 @@ Ett snack jag vill höra
 Ett kortsnack jag kan köra (typ 5-10 minuter)
 ===========================
 
-[mitt namn] [mitt snack beskrivet]
+[mitt namn] [mina snack beskrivet]
+   * Daniel - curl, http2, TLS, etc eller kanske något om Mozilla / Firefox typ
