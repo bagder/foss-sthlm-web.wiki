@@ -8,6 +8,8 @@ Projekt att jobba med under dagen
    * Daniel Stenberg - hålla ihop dagens evenemang, köra tävlingen, merga lite patchar
    * Jimmy Hedman - Bygga en Arduino Yún av en TP-Link 1043 och en vanlig Arduino Uno och förhoppningsvis en av en TP-Link 741 och en 3.3V Arduino Mini Pro. Om det blir någon tid över tänkte jag försöka bygga OpenWRT med 3.15-kärnan.
    * Christoffer Holmstedt - Leta komponenter till min energisnåla och lätta GPS-tracker samt lära mig processen att bygga linuxkärnan för BeagleBone Black.
+   * Daniel Hrynczenko - Peta vidare på en hexapod med raspberry pi+cam+wifi samt eventuellt labba lite med udoo+kamera/navspark
+
 
 Ett snack jag vill höra
 =======================
