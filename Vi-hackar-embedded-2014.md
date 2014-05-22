@@ -10,6 +10,7 @@ Projekt att jobba med under dagen
    * Christoffer Holmstedt - Leta komponenter till min energisnåla och lätta GPS-tracker samt lära mig processen att bygga linuxkärnan för BeagleBone Black.
    * Daniel Hrynczenko - Peta vidare på en hexapod med raspberry pi+cam+wifi samt eventuellt labba lite med udoo+kamera/navspark
    * Patrik Ekström - använda tinyduino som trådlös sensor kopplad mot Raspberry Pi gateway med html5 interface, och hacka lite med mitt Parallella-kort.
+   * Francesco Robino - hacka med LEON processorn och/eller OR1200 processorn på en DE0 FPGA, och lära mig lite mer om kernel moduler.
 
 Ett snack jag vill höra
 =======================
