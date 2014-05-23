@@ -20,7 +20,7 @@ Ett snack jag vill höra
 
 [namn på mig som önskar] [kort beskrivning]
    * Daniel Stenberg vill höra Björn Stenberg berätta om sitt Arduino-bygge i torkskåpet! (+1)
-
+   * Jimmy Hedman vill höra Benjamin Larsson berätta om sina äventyr i rtl_433-hackandet.
 
 Ett kortsnack jag kan köra (typ 5-10 minuter)
 ===========================
