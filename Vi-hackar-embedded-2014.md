@@ -12,12 +12,14 @@ Projekt att jobba med under dagen
    * Patrik Ekström - använda tinyduino som trådlös sensor kopplad mot Raspberry Pi gateway med html5 interface, och hacka lite med mitt Parallella-kort.
    * Francesco Robino - hacka med LEON processorn och/eller OR1200 processorn på en DE0 FPGA, och lära mig lite mer om kernel moduler.
    * Björn Stenberg - bygga en väggkalender av rpi + lcd-monitor
+   * Kjell Ericson - pilla Arduino. Köpt ett startkit som jag tänkte titta mer på.  Jag har gärna sällskap eller hänger på någon annan (ropa efter mig bara).
 
 Ett snack jag vill höra
 =======================
 
 [namn på mig som önskar] [kort beskrivning]
-   * Daniel Stenberg vill höra Björn Stenberg berätta om sitt Arduino-bygge i torkskåpet!
+   * Daniel Stenberg vill höra Björn Stenberg berätta om sitt Arduino-bygge i torkskåpet! (+1)
+
 
 Ett kortsnack jag kan köra (typ 5-10 minuter)
 ===========================
