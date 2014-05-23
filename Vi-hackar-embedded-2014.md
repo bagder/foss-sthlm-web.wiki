@@ -33,5 +33,5 @@ Ett kortsnack jag kan köra (typ 5-10 minuter)
 
 Donerad hårdvara
 ================
-   * Raspberry Pi (Daniel Stenberg) - jag ger bort min, inklusive 2GB SD-kort för nyttjande i roligt projekt (*tjingad*)
+   * Raspberry Pi (Daniel Stenberg) - jag ger bort min, inklusive 2GB SD-kort för nyttjande i roligt projekt
    * Arduino Nano (Daniel Stenberg) - giveaway-enheten från förra embeddedhacket ligger bara och skräpar hos mig och jag får inte tummen ur. Behöver du en till ett projekt så får du min!
