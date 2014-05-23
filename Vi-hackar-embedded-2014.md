@@ -26,3 +26,4 @@ Ett kortsnack jag kan köra (typ 5-10 minuter)
    * Daniel - curl, http2, TLS, etc eller kanske något om Mozilla / Firefox typ
    * Christoffer Holmstedt - Att spåra och följa en löpare
    * Björn Stenberg - jag kan berätta om mitt torkskåpsbygge eftersom iaf en person vill höra :)
+   * Björn Stenberg - favorit i repris: flyga modellflyg med halvdussinet arduinos
