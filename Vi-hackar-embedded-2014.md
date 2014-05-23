@@ -13,6 +13,7 @@ Projekt att jobba med under dagen
    * Francesco Robino - hacka med LEON processorn och/eller OR1200 processorn på en DE0 FPGA, och lära mig lite mer om kernel moduler.
    * Björn Stenberg - bygga en väggkalender av rpi + lcd-monitor
    * Kjell Ericson - pilla Arduino. Köpt ett startkit som jag tänkte titta mer på.  Jag har gärna sällskap eller hänger på någon annan (ropa efter mig bara).
+   * Mem Sandberg - Transcend WiFi SDHC-kort. Utforska (out-of-box) autorun-hook och se hur det fungerar att kanske byta boot-image. Hur fungerar detta med min kamera eller en RaspberryPi.
 
 Ett snack jag vill höra
 =======================
