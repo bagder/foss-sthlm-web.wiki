@@ -35,3 +35,4 @@ Donerad hårdvara
 ================
    * Raspberry Pi (Daniel Stenberg) - jag ger bort min, inklusive 2GB SD-kort för nyttjande i roligt projekt
    * Arduino Nano (Daniel Stenberg) - giveaway-enheten från förra embeddedhacket ligger bara och skräpar hos mig och jag får inte tummen ur. Behöver du en till ett projekt så får du min!
+   * TP-LINK 1043 (South Pole) - ett antal routrar som fått en felaktig firmware och behöver öppnas för att man ska kunna installera en ny. Jimmy Hedman kan hjälpa till med det. 
