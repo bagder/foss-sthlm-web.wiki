@@ -5,6 +5,8 @@ Erbjudna snack
 
 **Claes Jakobsson**, "Öppen källkod och hårdvara i botani.st"
 
+**Anders Wallenquist**,"Odoo ett fritt affärssystem"
+
 Att fylla ut med
 ================
 
