@@ -1,11 +1,13 @@
-Erbjudna snack
-==============
+Föredrag
+========
 
 **Edward Tjörnhammar**, "ett lightning talk om Nix/NixOS"
 
 **Claes Jakobsson**, "Öppen källkod och hårdvara i botani.st"
 
 **Anders Wallenquist**,"Odoo ett fritt affärssystem"
+
+**Francesco Robino**, "open source tools for FPGA development"
 
 Att fylla ut med
 ================
