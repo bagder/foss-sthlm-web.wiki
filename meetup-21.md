@@ -1,0 +1,7 @@
+Förslag på snack till [möte 21](https://www.meetup.com/FOSS-Sthlm/events/265447800/):
+
+| Topic         | Person         |
+|---------------|----------------|
+| FreeBSD       | Niclas Zeising
+| ZFS           | Niclas Zeising
+| HTTP/3 med curl | Daniel Stenberg
