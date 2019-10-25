@@ -11,4 +11,4 @@ Förslag på snack till [möte 21](https://www.meetup.com/FOSS-Sthlm/events/2654
 |Zephyr RTOS    | Björn Stenberg |
 |Öppen källkod på SVT   | flera korta presentationer i ett block? av FOSS-projekt etc på SVT
 |Open source på Expressen | Oscar Tholander |
-
+| Docs-as-code, and other ways to improve your open-source docs | Marcus Olsson |
