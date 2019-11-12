@@ -13,4 +13,4 @@ Förslag på snack till [möte 21](https://www.meetup.com/FOSS-Sthlm/events/2654
 |Open source på Expressen | Oscar Tholander |
 | Docs-as-code, and other ways to improve your open-source docs | Marcus Olsson |
 | DoH och/eller DoT på ditt lokala nätverk? | (önskad)
-| "Gain maturity in Open Source - governing Open Source in large organizations | Carl-Eric Mols (former head of Open Source strategy at Sony for many years
+| "Gain maturity in Open Source - governing Open Source in large organizations | Carl-Eric Mols (former head of Open Source strategy at Sony for a almost a decade)
