@@ -15,3 +15,4 @@ Förslag på snack till [möte 21](https://www.meetup.com/FOSS-Sthlm/events/2654
 | DoH och/eller DoT på ditt lokala nätverk? | (önskad)
 | "Gain maturity in Open Source - governing Open Source in large organizations | Carl-Eric Mols (former head of Open Source strategy at Sony for a almost a decade) |
 | Mysql-projektets historia | Martin Hansson |
+| Improving mob programming with UR Mobster | André Elmoznino Laufer |
