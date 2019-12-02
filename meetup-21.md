@@ -24,7 +24,7 @@ med "flera"
 
 ## 18:15 HTTP/3 med curl
 
-HTTP/3 är på ingång. Specen spikas snart, webbläsarna har tidig support, tjänster börjar experimentera med HTTTP/3. Häng med på "the bleeeding edge" och kör HTTP/3 med curl!
+HTTP/3 är på ingång. Specen spikas snart, webbläsarna har tidig support, tjänster börjar experimentera med HTTP/3. Häng med på "the bleeeding edge" och kör HTTP/3 med curl!
 
 med Daniel Stenberg
 
