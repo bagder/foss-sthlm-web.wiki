@@ -9,7 +9,7 @@ Eventet kommer filmas och göras tillgängligt på svtplay i efterhand.
 Insläpp sker från och med 16, och det uppskattas om man kan komma däromkring eller strax efter eftersom alla ska igenom kontrollen - och vi är över hundra personer anmälda. Namnen checkas av mot meetup-iistan, står man inte med där kommer man inte inte in.
 
 ## 17:00 Välkomna
-med Daniel, Josef, Claes)
+med Daniel, Josef, Claes
 
 ## 17:05 Gain maturity in Open Source
 governing Open Source in large organizations
