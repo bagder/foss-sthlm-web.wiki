@@ -1,6 +1,6 @@
 # [möte 21](https://www.meetup.com/FOSS-Sthlm/events/265447800/)
 
-Lokal: SVT, Oxenstiernsgatan 26-34 · Stockholm. Studio 3 (gamla bollibompa-studion). Klädhängare finns i studion. 
+**Lokal**: SVT, Oxenstiernsgatan 26-34 · Stockholm. Studio 3 (gamla bollibompa-studion). Klädhängare finns i studion. 
 
 Eventet kommer filmas och göras tillgängligt på svtplay i efterhand.
 
@@ -8,7 +8,9 @@ Eventet kommer filmas och göras tillgängligt på svtplay i efterhand.
 
 Insläpp sker från och med 16, och det uppskattas om man kan komma däromkring eller strax efter eftersom alla ska igenom kontrollen - och vi är över hundra personer anmälda. Namnen checkas av mot meetup-listan, står man inte med där kommer man inte inte in.
 
-Anmälan på: https://www.meetup.com/FOSS-Sthlm/events/265447800/
+**Anmälan på**: https://www.meetup.com/FOSS-Sthlm/events/265447800/
+
+**Käk**: Wraps finns vid ankomst, kaffe vid pausen!
 
 ## 17:00 Välkomna
 med Daniel, Josef, Claes
