@@ -1,3 +1,49 @@
+# [möte 21](https://www.meetup.com/FOSS-Sthlm/events/265447800/)
+
+Lokal: SVT, Oxenstiernsgatan 26-34 · Stockholm. Studio 3 (gamla bollibompa-studion). Klädhängare finns i studion. 
+
+Eventet kommer filmas och göras tillgängligt på svtplay i efterhand.
+
+**Alla besökare går igenom en säkerhetskontroll**, och får ett armband. I händelse av olagliga vapen (pepparsprej, knogjärn etc) är kontrollen tvungen att kalla in polis för besökaren!
+
+Insläpp sker från och med 16, och det uppskattas om man kan komma däromkring eller strax efter eftersom alla ska igenom kontrollen - och vi är över hundra personer anmälda. Namnen checkas av mot meetup-iistan, står man inte med där kommer man inte inte in.
+
+## 17:00 Välkomna
+med Daniel, Josef, Claes)
+
+## 17:05 Gain maturity in Open Source
+governing Open Source in large organizations
+
+med Carl-Eric Mols - former head of Open Source strategy at Sony for a almost a decade
+
+## 17:45 Öppen källkod på SVT
+
+med "flera"
+
+## 18:15 HTTP/3 med curl
+
+HTTP/3 är på ingång. Specen spikas snart, webbläsarna har tidig support, tjänster börjar experimentera med HTTTP/3. Häng med på "the bleeeding edge" och kör HTTP/3 med curl!
+
+med Daniel Stenberg
+
+## 18:45 paus
+
+## 19:00 Open source på Expressen
+
+med Oscar Tholander
+
+## 19:30 Running Linux kernel filesystem drivers in userspace
+
+med Andreas Gnau
+
+## 20:00 Docs-as-code
+
+med Marcus Olsson
+
+
+---
+
+
 Förslag på snack till [möte 21](https://www.meetup.com/FOSS-Sthlm/events/265447800/):
 
 | Topic         | Person         |
