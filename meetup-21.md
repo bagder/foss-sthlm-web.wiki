@@ -40,6 +40,9 @@ med Andreas Gnau
 
 med Marcus Olsson
 
+## 20:30 Avrundning
+
+... vi fick in många fler förslag på snack än vi fick plats med idag. Kanske bör vi planera in en 22:a redan nu?
 
 ---
 
