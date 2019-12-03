@@ -6,7 +6,9 @@ Eventet kommer filmas och göras tillgängligt på svtplay i efterhand.
 
 **Alla besökare går igenom en säkerhetskontroll**, och får ett armband. I händelse av olagliga vapen (pepparsprej, knogjärn etc) är kontrollen tvungen att kalla in polis för besökaren!
 
-Insläpp sker från och med 16, och det uppskattas om man kan komma däromkring eller strax efter eftersom alla ska igenom kontrollen - och vi är över hundra personer anmälda. Namnen checkas av mot meetup-listan, står man inte med där kommer man inte inte in.
+**Legitimation krävs och måste överensstämma** med anmälan. Kontrolrollera att ditt namn syns i helhet på [meetup-listan](https://www.meetup.com/FOSS-Sthlm/events/265447800/attendees/). Ifall inte riktigt förnamn och efternamn står på Meetup, vänligen ändra eller [komplettera här](https://docs.google.com/forms/d/e/1FAIpQLSe1BYChSACG0-_pfK5zD4dqiO41GK0fZugTZD4_qh3oEz1LVA/viewform): 
+
+Insläpp sker från och med 16, och det uppskattas om man kan komma däromkring eller strax efter eftersom alla ska igenom kontrollen - och vi är över hundra personer anmälda. Namnen checkas av mot meetup-listan, står man inte med där kommer man inte inte in. 
 
 **Anmälan på**: https://www.meetup.com/FOSS-Sthlm/events/265447800/
 
