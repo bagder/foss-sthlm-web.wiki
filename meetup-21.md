@@ -12,7 +12,7 @@ Insläpp sker från och med 16, och det uppskattas om man kan komma däromkring 
 
 **Anmälan på**: https://www.meetup.com/FOSS-Sthlm/events/265447800/
 
-**Käk**: Wraps finns vid ankomst, kaffe vid pausen!
+**Käk**: Matlådor finns vid ankomst (vegetariska och veganska alternativ finns), kaffe med godsak till pausen!
 
 ## 17:00 Välkomna
 med Daniel, Josef, Claes
