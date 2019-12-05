@@ -40,7 +40,32 @@ med Oscar Tholander
 
 ## 19:30 Running Linux kernel filesystem drivers in userspace
 
-med Andreas Gnau
+Mounting untrusted file systems using kernel-space file system drivers can
+present a security risk. Accessing and modifying the files stored inside file
+system images without administrative rights is useful when using virtual
+machines for development or when developing for an embedded platform. LKLFUSE
+enables mounting filesystems in user space using FUSE (File System in User
+Space) and LKL (Linux Kernel Library). LKL enables running the Linux kernel as a
+userspace library. LKL is a an "architecture" in the Linux kernel that either
+uses a list of callbacks (host operations) defined by the application to provide
+timers, threading primitives etc. \cite{lkl_doc}. An Implementation of those
+callbacks is provided for common host operating systems such as Windows or
+Linux.
+
+First, an overview of the security problems of mounting untrusted filesystems
+will be provided, followed by an introduction to LKLFUSE and related work and
+FUSE and LKL. A discussion of he current status, performance numbers,
+limitations and future work concludes the presentation.
+
+https://github.com/lkl/linux/blob/master/Documentation/lkl.txt
+
+(If I can fit it in the time, I may provide *brief* overview  of other uses of
+LKL as well, since I think it is a very interesting technology that is not that
+well-known.)
+
+*Andreas Gnau har sysslat mest med Embedded Linux och jobbar som konsult
+(just nu i uppdrag hos Tobii). Har tidigare jobbat på HP, Intel, ÅF.
+Orsprungligen från Tyskland, har bott i Sverige i fem år.*
 
 ## 20:00 Docs-as-code
 
