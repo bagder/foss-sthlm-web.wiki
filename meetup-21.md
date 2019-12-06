@@ -34,7 +34,7 @@ SVT har länge haft en öppen källkod produkt som används världen över - Cas
 
 HTTP/3 är på ingång. Specen spikas snart, webbläsarna har tidig support, tjänster börjar experimentera med HTTP/3. Häng med på "the bleeeding edge" och kör HTTP/3 med curl!
 
-*Daniel Stenberg har jobbat med HTTP-implementationer i över tjugo år, inom IETF och standarisering i över tio år och leder curl-projektet sedan födelsen.*
+*Daniel Stenberg har jobbat med HTTP-implementationer i över tjugo år, inom IETF och standarisering i över tio år och leder curl-projektet.*
 
 ## 18:45 paus
 
