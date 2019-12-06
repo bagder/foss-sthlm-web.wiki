@@ -40,7 +40,7 @@ HTTP/3 채r p책 ing책ng. Specen spikas snart, webbl채sarna har tidig support, tj�
 
 ## 19:00 Open source p책 Expressen
 
-How Expressen Utvecklings is organizing their teams and code from best practices from the open source community.
+How Expressen Utveckling is organizing their teams and code from best practices from the open source community.
 How we share code between our applications and how we open source it and a show case of some of our open sourced projects.
 
 *Oscar Tholander, Tech Lead at Expressen Utveckling.*
