@@ -66,13 +66,8 @@ limitations and future work concludes the presentation.
 
 https://github.com/lkl/linux/blob/master/Documentation/lkl.txt
 
-(If I can fit it in the time, I may provide *brief* overview  of other uses of
-LKL as well, since I think it is a very interesting technology that is not that
-well-known.)
+*Andreas Gnau, Consultant for Embedded Linux*
 
-*Andreas Gnau har sysslat mest med Embedded Linux och jobbar som konsult
-(just nu i uppdrag hos Tobii). Har tidigare jobbat på HP, Intel, ÅF.
-Orsprungligen från Tyskland, har bott i Sverige i fem år.*
 
 ## 20:00 Docs-as-code
 
