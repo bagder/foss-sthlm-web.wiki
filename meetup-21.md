@@ -57,7 +57,7 @@ enables mounting filesystems in user space using FUSE (File System in User
 Space) and LKL (Linux Kernel Library). LKL enables running the Linux kernel as a
 userspace library. LKL is a an "architecture" in the Linux kernel that either
 uses a list of callbacks (host operations) defined by the application to provide
-timers, threading primitives etc. \cite{lkl_doc}. An Implementation of those
+timers, threading primitives etc. An Implementation of those
 callbacks is provided for common host operating systems such as Windows or
 Linux.
 
