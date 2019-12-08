@@ -20,7 +20,9 @@ med Daniel, Josef, Claes
 ## 17:05 Gain maturity in Open Source
 governing Open Source in large organizations
 
-med Carl-Eric Mols - former head of Open Source strategy at Sony for a almost a decade
+Carl-Eric Mols - former head of Open Source strategy at Sony for a almost a decade.
+
+"The experiences from Sony Mobile and other companies who have embarked the journey of Open Source have been used to formulate a model which describes how to go from an ad-hoc view on the usage of Open Source to a way of working where Open Source is part of the strategic decisions and business. The talk will present examples of characteristic pattern activities at different phases of the maturity model and concludes with the introduction of a handbook on an Open Source Program for Industrials. In short, the talk presents how to manage and govern Open Source in a large, industrial setting while benefiting of growing and extending your business."
 
 ## 17:45 Öppen källkod på SVT
 
