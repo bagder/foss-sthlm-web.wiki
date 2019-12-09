@@ -71,9 +71,11 @@ https://github.com/lkl/linux/blob/master/Documentation/lkl.txt
 *Andreas Gnau, Consultant for Embedded Linux*
 
 
-## 20:00 Docs-as-code
+## 20:00 Docs-as-code, and other ways to improve your open source docs
 
-med Marcus Olsson
+Your open source project has growing, improving, and amassing new features. The README is getting unwieldy, and you decide that it’s about time that your baby gets some proper documentation. But how do you document a non-trivial open source project? How do you make sure that your docs are consistent, even with several authors around the world, many who don’t have English as their native language? Marcus shares some of his experiences from the Grafana project.
+
+_Marcus Olsson is a Developer Advocate at Grafana Labs, where he helps users and contributors to use and develop for the Grafana open source project._
 
 ## 20:30 Avrundning
 
