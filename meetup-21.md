@@ -28,7 +28,7 @@ Carl-Eric Mols - former head of Open Source strategy at Sony for a almost a deca
 
 SVT har länge haft en öppen källkod produkt som används världen över - CasparCG. På senare tid har SVT fokuserat mer på samarbete med andra aktörer, och där är öppen källkod en naturlig och viktig del inför framtiden. 
 
-- Kort presentation av hur vi arbetar med öppen källkod på SVT samt historik och några projektexempel (5-10 min) Talare: Josef Andersson
+- Kort presentation av hur vi arbetar med öppen källkod på SVT samt historik och några projektexempel (5-10 min) Talare: Josef Andersson, Björn Molin
 - ORM - the Origin Routing machine https://github.com/SVT/orm Talare: Christian Hernvall, Frida Hjelm (10 min)
 - Vivict - Visual video quality tool https://github.com/SVT/vivict Talare: Gustav Grusell (10 min)
 
